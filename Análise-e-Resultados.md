@@ -19,7 +19,7 @@ Com eles é possível desenhar os seguintes gráficos _boxplot_:
 
 Na partida 2, a diferença entre o jogador P e o jogador Q é reduzida [...]
 
-Nessa simulação, usamos P = 0.?? e Q = 0.??
+Nessa simulação, usamos P = 0.55 e Q = 0.45
 
 *
 *
