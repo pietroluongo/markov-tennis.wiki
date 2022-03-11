@@ -48,11 +48,11 @@ Nessa simulação, usamos P = 0.7 e Q = 0.3, obtendo-se os seguintes resultados:
 
 Com eles é possível desenhar os seguintes gráficos _boxplot_:
 
-![p1-img1](https://user-images.githubusercontent.com/61244675/157980017-5f58b5e2-6a75-4760-b66e-82b87ce9f8ad.png)
+![p1-img1](https://user-images.githubusercontent.com/61244675/157984665-c704c69d-fb88-4b88-9150-028c95b14e65.png)
 
-![p1-img2](https://user-images.githubusercontent.com/61244675/157980024-d0083722-fd0b-41ed-a2a7-0498d4923048.png)
+![p1-img2](https://user-images.githubusercontent.com/61244675/157984674-51bc204e-1d4d-4e03-bdaf-916452f40b88.png)
 
-![p1-img3](https://user-images.githubusercontent.com/61244675/157980029-0f6213c9-7f25-4b7e-a3e6-16d7f523d39e.png)
+![p1-img3](https://user-images.githubusercontent.com/61244675/157984678-843cff23-4bef-4061-955c-f8c51bdfe691.png)
 
 ## Resultados da Partida 2
 
