@@ -107,4 +107,4 @@ Com eles é possível desenhar os seguintes gráficos _boxplot_:
 
 ## Conclusão geral
 
-A partir dos resultados mostrados acima, percebe-se que, ainda que o jogador P tenha pouca vantagem em relação ao jogador Q, ou seja, P é um pouco melhor que o jogador Q, este ainda ganha a maioria dos jogos. 
+A partir dos resultados mostrados acima, percebe-se que, ainda que o jogador P tenha pouca vantagem em relação ao jogador Q, ou seja, mesmo que P seja só um pouco melhor que Q, este ainda ganha a maioria dos jogos. 
