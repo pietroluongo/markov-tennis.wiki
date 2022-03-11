@@ -50,7 +50,5 @@ Nessa simulação, usamos P = 0.55 e Q = 0.45
 
 Com eles é possível desenhar os seguintes gráficos _boxplot_:
 ![p2-img1](https://user-images.githubusercontent.com/61244675/157980017-5f58b5e2-6a75-4760-b66e-82b87ce9f8ad.png)
-![p2-img
+![p2-img2](https://user-images.githubusercontent.com/61244675/157980024-d0083722-fd0b-41ed-a2a7-0498d4923048.png)
 ![p2-img3](https://user-images.githubusercontent.com/61244675/157980029-0f6213c9-7f25-4b7e-a3e6-16d7f523d39e.png)
-2](https://user-images.githubusercontent.com/61244675/157980024-d0083722-fd0b-41ed-a2a7-0498d4923048.png)
-
