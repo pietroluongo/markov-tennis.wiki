@@ -1,6 +1,5 @@
 # Análise Geral
 
-
 ## Resultados da Partida 1
 
 Na partida 1, o jogador P é muito melhor que o jogador Q.
@@ -10,7 +9,7 @@ Nessa simulação, usamos P = 0.7 e Q = 0.3, obtendo-se os seguintes resultados:
 ### Estatísticas para espaço amostral de 3 partidas:
 
 * Média de vitórias de P = 2.65
-* Média de vitória de Q = 0.35
+* Média de vitórias de Q = 0.35
 
 * Desvio padrão de vitórias de P = 1.6278820596099706
 * Desvio padrão de vitórias de Q = 0.5916079783099616
@@ -104,3 +103,8 @@ Com eles é possível desenhar os seguintes gráficos _boxplot_:
 ![p2-img2](https://user-images.githubusercontent.com/61244675/157980024-d0083722-fd0b-41ed-a2a7-0498d4923048.png)
 
 ![p2-img3](https://user-images.githubusercontent.com/61244675/157980029-0f6213c9-7f25-4b7e-a3e6-16d7f523d39e.png)
+
+
+## Conclusão geral
+
+A partir dos resultados abaixo 
