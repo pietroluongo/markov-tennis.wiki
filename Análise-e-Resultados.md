@@ -48,8 +48,8 @@ Nessa simulação, usamos P = 0.55 e Q = 0.45, obtendo-se os seguintes resultado
 
 ### Estatísticas Gerais
 * Média dos números sorteados: 0.504879406629957
-* P ganha em média 23 de 30 partidas, 76.66666666666667%
 * Desvio padrão dos número sorteados: 0.2870262929462377
+* P ganha em média 23 de 30 partidas, 76.66666666666667%
 * Em média, cada partida tem 64.26388888888889 pontos
 * Em média, cada jogo tem 6.844674556213017 pontos
 * Em média, cada set tem 9.38888888888889 jogos
@@ -62,5 +62,7 @@ Nessa simulação, usamos P = 0.55 e Q = 0.45, obtendo-se os seguintes resultado
 
 Com eles é possível desenhar os seguintes gráficos _boxplot_:
 ![p2-img1](https://user-images.githubusercontent.com/61244675/157980017-5f58b5e2-6a75-4760-b66e-82b87ce9f8ad.png)
+
 ![p2-img2](https://user-images.githubusercontent.com/61244675/157980024-d0083722-fd0b-41ed-a2a7-0498d4923048.png)
+
 ![p2-img3](https://user-images.githubusercontent.com/61244675/157980029-0f6213c9-7f25-4b7e-a3e6-16d7f523d39e.png)
